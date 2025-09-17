@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="./assets/css/variables.css">
+    <link rel="stylesheet" href="./assets/css/generals.css">
+    <script type="module" src="./lit-components.js"></script>
+
+    <script type="module" src="./components/my-button/my-button.js"></script>
+    <script type="module" src="./components/my-text/my-text.js"></script>
+    <script type="module" src="./components/my-card/my-card.js"></script>
+    <script type="module" src="./components/my-table/my-table.js"></script>
+    <script type="module" src="./components/my-input/my-input.js"></script>
+</head>
+
+<body>
+    <!-- <mi-componente nombre="Aaron"></mi-componente> -->
+
+    <my-text _label="Componentes de color" _color="black" _size="title"></my-text>
+    <br>
+    <my-text _label="color primary" _color="primary" _size="subtitle"></my-text>
+    <my-text _label="color secondary" _color="secondary" _size="subtitle"></my-text>
+    <my-text _label="color danger" _color="danger" _size="subtitle"></my-text>
+    <my-text _label="color success" _color="success" _size="subtitle"></my-text>
+    <my-text _label="color info" _color="info" _size="subtitle"></my-text>
+    <my-text _label="color warning" _color="warning" _size="subtitle"></my-text>
+
+    <br><br>
+    <my-text _label="Componentes de botón" _color="black" _size="title"></my-text>
+    <br>
+    <my-button id="btn" btn_label="Pulsar" btn_color="primary"></my-button>
+    <my-button id="btn2" btn_label="Pulsar" btn_color="success"></my-button>
+    <my-button id="btn3" btn_label="Pulsar" btn_color="danger"></my-button>
+    <my-button id="btn4" btn_label="Pulsar" btn_color="warning"></my-button>
+
+    <br><br>
+    <my-text _label="Componentes de card" _color="black" _size="title"></my-text>
+    <br>
+    <my-card>
+        <my-text slot="header" _label="Presentación de indicadores" _color="primary" _size="subtitle"></my-text>
+        <my-input id="my-form-input" label="Nombre del usuario"></my-input>
+        <!-- <input type="text" id="search"> -->
+        <my-table id="my-products-table"></my-table>
+    </my-card>
+
+</body>
+
+<!-- <script>
+    document.getElementById('btn').addEventListener('button-click', (e) => {
+        console.log('Botón clickeado:', e.detail);
+    });
+</script> -->
+<script>
+    setDataToTable()
+
+    function setDataToTable() {
+        tableComponent = document.getElementById('my-products-table');
+        const searchInput = document.getElementById('my-form-input');
+
+        products = [
+            { id: 1, name: 'Laptop', price: 1200, status: 'Done' },
+            { id: 2, name: 'Mouse', price: 25, status: 'Done' },
+            { id: 3, name: 'Teclado', price: 75, status: 'Done' }
+        ];
+
+        tableComponent.data = products;
+
+        const filterProducts = (searchTerm) => {
+            const lowerCaseTerm = searchTerm.toLowerCase();
+            const filteredData = products.filter(product =>
+                product.name.toLowerCase().includes(lowerCaseTerm)
+            );
+            tableComponent.data = filteredData;
+        };
+
+        searchInput.addEventListener('input-change', (event) => {
+            console.log(event.detail);
+
+            filterProducts(event.detail);
+        });
+    }
+</script>
+
+<script>
+
+
+
+
+</script>
+
+</html>

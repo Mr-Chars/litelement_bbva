@@ -1,0 +1,55 @@
+:host {
+    --text-size-title: clamp(1.8rem, 4vw, 2.5rem);
+    --text-size-subtitle: clamp(1.2rem, 3vw, 1.75rem);
+    --text-size-body: clamp(1rem, 2.5vw, 1.25rem);
+    --text-size-detail: clamp(0.9rem, 2vw, 1rem);
+}
+
+.text-size-title {
+    font-size: var(--text-size-title);
+}
+
+.text-size-subtitle {
+    font-size: var(--text-size-subtitle);
+}
+
+.text-size-body {
+    font-size: var(--text-size-body);
+}
+
+.text-size-detail {
+    font-size: var(--text-size-detail);
+}
+
+/* class colors*/
+.--color-success {
+    color: var(--color-success);
+}
+
+.--color-primary {
+    color: var(--color-primary);
+}
+
+.--color-secondary {
+    color: var(--color-secondary);
+}
+
+.--color-info {
+    color: var(--color-info);
+}
+
+.--color-danger {
+    color: var(--color-danger);
+}
+
+.--color-warning {
+    color: var(--color-warning);
+}
+
+.--color-white {
+    color: var(--color-white);
+}
+
+.--color-black {
+    color: var(--color-black);
+}

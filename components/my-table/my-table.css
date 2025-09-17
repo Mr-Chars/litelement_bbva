@@ -1,0 +1,44 @@
+:host {
+    display: block;
+    font-family: sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.actions-cell {
+    display: flex;
+    gap: 8px;
+}
+
+.actions-cell button {
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    transition: background-color 0.2s;
+}
+
+.actions-cell .edit-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.actions-cell .delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
